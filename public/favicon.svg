@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="밤길">
+  <rect width="64" height="64" rx="16" fill="#0a101d"/>
+  <rect x="0.75" y="0.75" width="62.5" height="62.5" rx="15.25" fill="none" stroke="#c9f26d" stroke-opacity="0.35" stroke-width="1.5"/>
+  <path d="M40.5 16.5a12.5 12.5 0 1 0 7.2 22.6A11 11 0 1 1 40.5 16.5Z" fill="#c9f26d"/>
+  <circle cx="22" cy="48" r="2.2" fill="#c9f26d"/>
+  <circle cx="30" cy="46" r="2.2" fill="#c9f26d"/>
+  <circle cx="38" cy="47" r="2.2" fill="#c9f26d"/>
+  <circle cx="46" cy="43" r="3" fill="#ff8a7a"/>
+  <path d="M20 47c6-2 9 2 15-1s8-1 12-4" fill="none" stroke="#c9f26d" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="1 7" opacity="0.9"/>
+</svg>

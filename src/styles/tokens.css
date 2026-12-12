@@ -1,0 +1,112 @@
+@font-face {
+  font-family: "Pretendard Variable";
+  font-weight: 45 920;
+  font-style: normal;
+  font-display: swap;
+  src: url("/fonts/PretendardVariable.woff2") format("woff2-variations");
+}
+
+@font-face {
+  font-family: "Space Grotesk";
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  src: url("/fonts/SpaceGrotesk-400.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Space Grotesk";
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+  src: url("/fonts/SpaceGrotesk-500.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Space Grotesk";
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+  src: url("/fonts/SpaceGrotesk-600.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Space Grotesk";
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+  src: url("/fonts/SpaceGrotesk-700.woff2") format("woff2");
+}
+
+:root {
+  --font-ui: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, system-ui,
+    "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+  --font-num: "Space Grotesk", "Pretendard Variable", sans-serif;
+
+  --sidebar-w: 430px;
+  --peek: 178px;
+  --sos-bar: 66px;
+  --radius-sm: 10px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --radius-xl: 26px;
+
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-spring: cubic-bezier(0.34, 1.4, 0.64, 1);
+}
+
+:root,
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #070c15;
+  --bg-elevated: #0a111e;
+  --panel: #0c1424;
+  --panel-2: #111b2e;
+  --panel-3: #17233a;
+  --text: #f0f3e8;
+  --text-2: #b7c1d1;
+  --muted: #7f8a9e;
+  --line: rgba(255, 255, 255, 0.08);
+  --line-strong: rgba(255, 255, 255, 0.16);
+  --accent: #c9f26d;
+  --accent-ink: #0b1204;
+  --accent-soft: rgba(201, 242, 109, 0.12);
+  --accent-line: rgba(201, 242, 109, 0.32);
+  --mint: #66e3b4;
+  --blue: #78a9ff;
+  --amber: #ffbe55;
+  --coral: #ff8a7a;
+  --danger: #ff6b5e;
+  --shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
+  --shadow-soft: 0 10px 30px rgba(0, 0, 0, 0.28);
+  --glass: rgba(8, 13, 24, 0.82);
+  --glass-strong: rgba(10, 16, 29, 0.94);
+  --map-tint: rgba(7, 12, 21, 0.1);
+  --on-accent: #0b1204;
+}
+
+:root[data-theme="light"] {
+  color-scheme: light;
+  --bg: #f2f0e8;
+  --bg-elevated: #eae7dc;
+  --panel: #fbfaf5;
+  --panel-2: #ffffff;
+  --panel-3: #f0eee5;
+  --text: #11161f;
+  --text-2: #3e4755;
+  --muted: #6c7584;
+  --line: rgba(17, 22, 31, 0.1);
+  --line-strong: rgba(17, 22, 31, 0.2);
+  --accent: #4d7a00;
+  --accent-ink: #ffffff;
+  --accent-soft: #e8f4c7;
+  --accent-line: rgba(77, 122, 0, 0.3);
+  --mint: #0c8760;
+  --blue: #2e62c7;
+  --amber: #a96600;
+  --coral: #d1483d;
+  --danger: #cf3f34;
+  --shadow: 0 24px 60px rgba(44, 47, 36, 0.16);
+  --shadow-soft: 0 10px 30px rgba(44, 47, 36, 0.1);
+  --glass: rgba(251, 250, 245, 0.86);
+  --glass-strong: rgba(251, 250, 245, 0.97);
+  --map-tint: rgba(242, 240, 232, 0.04);
+  --on-accent: #ffffff;
+}
