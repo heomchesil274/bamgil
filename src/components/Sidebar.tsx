@@ -8,7 +8,16 @@ import { RouteResults } from "./RouteResults";
 import { ThemeToggle } from "./ThemeToggle";
 
 export function Sidebar() {
-  const { start, end, selectedRoute, sheetOpen, setSheetOpen } = usePlanner();
+  const { start, end, selectedRoute, sheetOpen, setSheetOpen, customMode, customWaypoints } =
+    usePlanner();
+  const pickingStart = customMode && customWaypoints.length < 1;
+  const pickingEnd = customMode && customWaypoints.length < 2;
+  const setupLabel =
+    customWaypoints.length < 1
+      ? "지도를 눌러 출발지를 골라 주세요"
+      : customWaypoints.length < 2
+        ? "이제 지도에서 도착지를 골라 주세요"
+        : "경유지를 더 누르거나 완료하세요";
 
   return (
     <aside className={`sidebar ${sheetOpen ? "is-open" : ""}`}>
@@ -34,10 +43,14 @@ export function Sidebar() {
         </div>
         <div className="peek__route">
           <span className="peek__dot peek__dot--start" />
-          <span className="peek__name">{start?.name ?? "출발지"}</span>
+          <span className="peek__name">
+            {pickingStart ? "지도에서 선택" : (start?.name ?? "출발지")}
+          </span>
           <Icon name="arrow-right" size={13} />
           <span className="peek__dot peek__dot--end" />
-          <span className="peek__name">{end?.name ?? "도착지"}</span>
+          <span className="peek__name">
+            {pickingEnd ? "지도에서 선택" : (end?.name ?? "도착지")}
+          </span>
         </div>
         {selectedRoute ? (
           <div className="peek__summary">
@@ -54,7 +67,7 @@ export function Sidebar() {
           </div>
         ) : (
           <button type="button" className="peek__setup" onClick={() => setSheetOpen(true)}>
-            출발지와 도착지를 골라 주세요
+            {customMode ? setupLabel : "출발지와 도착지를 골라 주세요"}
           </button>
         )}
       </div>
